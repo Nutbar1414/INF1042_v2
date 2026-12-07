@@ -71,4 +71,4 @@ for forme in list_Forme:
     print(f"{forme.__class__.__name__}: "
           f"Aire = {round(forme.aire(), 2)} "
           f"Perimetre = {round(forme.perimetre(), 2)} ")
-#Wahoo 
+#Wahoo
