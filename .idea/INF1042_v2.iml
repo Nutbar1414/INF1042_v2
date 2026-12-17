@@ -4,8 +4,9 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/exercices/module_05/Tache_05/V1/version_3/.venv" />
     </content>
-    <orderEntry type="jdk" jdkName="~\OneDrive\Documents\GitHub\INF1042_v2\.venv" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="~\AppData\Local\Programs\Python\Python313\python.exe" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
   <component name="PyDocumentationSettings">
